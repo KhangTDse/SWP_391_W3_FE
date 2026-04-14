@@ -48,7 +48,7 @@ function Header() {
 
   useEffect(() => {
     fetchNotifications();
-    const interval = setInterval(fetchNotifications, 5000); // poll every 5s for real-time feel
+    const interval = setInterval(fetchNotifications, 5000); // poll every 5s for real-time feel.
     return () => clearInterval(interval);
   }, [currentUser]);
 

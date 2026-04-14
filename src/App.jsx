@@ -69,7 +69,7 @@ function App() {
             <Route path="/dashboard/return-requests" element={<ReturnRequestManagementPage />} />
             <Route path="/dashboard/return-requests/:requestId" element={<ReturnRequestDetailPage />} />
 
-        </Route>
+        </Route> 
       </Routes>
     </div>
   );
